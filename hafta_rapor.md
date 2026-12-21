@@ -1,9 +1,9 @@
 # 📊 Mindgaps Daily — Haftalık Rapor
-_2026-12-14T09:52+00:00_
+_2026-12-21T00:57+00:00_
 
 ## Özet
-- **Abone:** 3 (+1 bu hafta)
-- **Toplam view:** 6,141 (+9 bu hafta)
+- **Abone:** 3 (+0 bu hafta)
+- **Toplam view:** 6,150 (+9 bu hafta)
 - **Toplam video:** 112
 - **Son 7 gün:** 0 video, 0 izl, ort 0/video
 - **<50 izl video sayısı:** 0/0 (kalite_temizleyici aday)
